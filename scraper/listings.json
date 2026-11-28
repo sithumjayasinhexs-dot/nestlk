@@ -1,5 +1,73 @@
 [
  {
+  "id": "patpat-448385",
+  "title": "Room for Rent in Piliyandala",
+  "uni": "University of Moratuwa",
+  "city": "Piliyandala",
+  "price": 15000,
+  "type": "Single room",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [],
+  "phone": "+94715735000",
+  "days": 0,
+  "featured": false,
+  "source": "patpat.lk",
+  "url": "https://patpat.lk/en/ad/property/room-for-rent-in-piliyandala-448385",
+  "lat": 6.804,
+  "lng": 79.9205,
+  "desc": "Imported from patpat.lk — Room rent with attached bathroom 300m to kotagedara junction ( 157 kahapola piliyandala bus route ) 2.5 km to piliyandala town Suitable for Couple or single person Call for more details",
+  "photos": [
+   "https://cdn.patpat.lk/listing-media-files/uploads/U4cqO65dcnxepVMGhu5xudZ6YD7c6Rdjs3Wt1ZUc.jpg",
+   "https://cdn.patpat.lk/listing-media-files/uploads/ymYkbbIc5ZOfMM2m7Wbfu2EPbYd3pyiufhNRxdxZ.jpg"
+  ]
+ },
+ {
+  "id": "patpat-448321",
+  "title": "Room for Rent in Rajagiriya",
+  "uni": "University of Colombo",
+  "city": "Rajagiriya",
+  "price": 12000,
+  "type": "Single room",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [],
+  "phone": "+94776073797",
+  "days": 0,
+  "featured": false,
+  "source": "patpat.lk",
+  "url": "https://patpat.lk/en/ad/property/room-for-rent-in-rajagiriya-448321",
+  "lat": 6.9094,
+  "lng": 79.8877,
+  "desc": "Imported from patpat.lk — Rooms available near rajagiriya As single rooms or sharing room Parking available for cars,motorbikes Calming environment 300m to the bus stop 2km to the koswatta junction 1km to amba gaha junction For single room",
+  "photos": [
+   "https://cdn.patpat.lk/listing-media-files/uploads/V7kJc7UM0D9SEH1P1f03oQH3ql29rBIzwIqvmxhZ.jpg",
+   "https://cdn.patpat.lk/listing-media-files/uploads/Y0SOEkGaON9oJw747vn2zkZ4Xi7RYVnDAbesvKwm.jpg"
+  ]
+ },
+ {
+  "id": "patpat-448259",
+  "title": "Room for Rent in Kollupitiya (Colombo 03)",
+  "uni": "University of Colombo",
+  "city": "Kollupitiya",
+  "price": 20000,
+  "type": "Single room",
+  "gender": "Ladies",
+  "dist": "see ad",
+  "facs": [],
+  "phone": "+94711660625",
+  "days": 0,
+  "featured": false,
+  "source": "patpat.lk",
+  "url": "https://patpat.lk/en/ad/property/room-for-rent-in-kollupitiya-colombo-03-448259",
+  "lat": 6.9306,
+  "lng": 79.8583,
+  "desc": "Imported from patpat.lk — only for one girl | one room | no kitchen | no parking | secure place | 500m forJunction",
+  "photos": [
+   "https://cdn.patpat.lk/listing-media-files/uploads/JzP55cxAmJ5FrfWPW3tiZPLjWPUWqvVH38vLI1jg.jpg"
+  ]
+ },
+ {
   "id": "patpat-447845",
   "title": "Annex for Rent in Borella (Colombo 08)",
   "uni": "University of Colombo",
