@@ -1,5 +1,75 @@
 [
  {
+  "id": "fbpost-2230821107850784",
+  "title": "House for rent — Hammalawa Road, Kuliyapitiya",
+  "uni": "Wayamba University",
+  "city": "Kuliyapitiya",
+  "price": 0,
+  "type": "House",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [
+   "Kitchen",
+   "Attached bathroom",
+   "Parking"
+  ],
+  "phone": "0761154177",
+  "days": 0,
+  "featured": false,
+  "source": "facebook",
+  "url": "https://facebook.com/groups/911578053108436/permalink/2230821107850784/",
+  "lat": 7.4696,
+  "lng": 80.0388,
+  "desc": "From Facebook — Single-storey house for rent on Hammalawa Road, 1 km from Kuliyapitiya town: 2 bedrooms, kitchen, bathroom, hall and verandah, with parking and clean well water. Available from 5 January.",
+  "photos": []
+ },
+ {
+  "id": "fbpost-2230039414595620",
+  "title": "Apartment for rent — Wellawatte (Colombo 06)",
+  "uni": "University of Colombo",
+  "city": "Wellawatta (Colombo 06)",
+  "price": 140000,
+  "type": "Boarding",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [
+   "Kitchen",
+   "Parking"
+  ],
+  "phone": "0772742223",
+  "days": 1,
+  "featured": false,
+  "source": "facebook",
+  "url": "https://facebook.com/groups/911578053108436/permalink/2230039414595620/",
+  "lat": 6.927,
+  "lng": 79.861,
+  "desc": "From Facebook — 2-bedroom apartment on Frances Road, Wellawatte, behind Cargills Food City: 3rd floor, spacious kitchen, hot water, 24/7 security, parking for one vehicle. Rs 140,000/month, 6 months key money. Available",
+  "photos": []
+ },
+ {
+  "id": "fbpost-1827550945183729",
+  "title": "Boarding for university students — Mattagoda housing complex",
+  "uni": "University of Sri Jayewardenepura",
+  "city": "Mattagoda",
+  "price": 0,
+  "type": "Boarding",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [
+   "Attached bathroom",
+   "Kitchen"
+  ],
+  "phone": "0777514675",
+  "days": 2,
+  "featured": false,
+  "source": "facebook",
+  "url": "https://facebook.com/groups/435342331071271/permalink/1827550945183729/",
+  "lat": 6.8476,
+  "lng": 79.9943,
+  "desc": "From Facebook — Accommodation for university students in the Mattagoda housing complex: 2 rooms, kitchen and hall with attached bathroom. Contact Samarasinghe.",
+  "photos": []
+ },
+ {
   "id": "patpat-448385",
   "title": "Room for Rent in Piliyandala",
   "uni": "University of Moratuwa",
@@ -212,7 +282,7 @@
    "Parking"
   ],
   "phone": "0762632245",
-  "days": 5,
+  "days": 1,
   "featured": false,
   "source": "facebook",
   "url": "https://facebook.com/groups/207806823125969/permalink/2297941077445856/",
