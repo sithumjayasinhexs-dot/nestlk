@@ -1,5 +1,25 @@
 [
  {
+  "id": "fbpost-1464326612571425",
+  "title": "Boarding for 3 girls near Uva Wellassa University, Badulla",
+  "uni": "Uva Wellassa University",
+  "city": "Badulla",
+  "price": 0,
+  "type": "Boarding",
+  "gender": "Girls",
+  "dist": "see ad",
+  "facs": [],
+  "phone": "0707232870",
+  "days": 1,
+  "featured": false,
+  "source": "facebook",
+  "url": "https://facebook.com/groups/444559517881478/permalink/1464326612571425/",
+  "lat": 6.987,
+  "lng": 81.0565,
+  "desc": "From Facebook — Boarding for 3 girls near Uva Wellassa University, Badulla. Call 0707232870.",
+  "photos": []
+ },
+ {
   "id": "patpat-451306",
   "title": "Room for Rent in Moratuwa",
   "uni": "University of Moratuwa",
@@ -187,10 +207,10 @@
  },
  {
   "id": "fbpost-2230039414595620",
-  "title": "Apartment for rent — Wellawatte (Colombo 06)",
+  "title": "2-bedroom apartment for rent — Wellawatte (Colombo 06)",
   "uni": "University of Colombo",
   "city": "Wellawatta (Colombo 06)",
-  "price": 140000,
+  "price": 150000,
   "type": "Boarding",
   "gender": "Any",
   "dist": "see ad",
@@ -205,7 +225,7 @@
   "url": "https://facebook.com/groups/911578053108436/permalink/2230039414595620/",
   "lat": 6.927,
   "lng": 79.861,
-  "desc": "From Facebook — 2-bedroom apartment on Frances Road, Wellawatte, behind Cargills Food City: 3rd floor, spacious kitchen, hot water, 24/7 security, parking for one vehicle. Rs 140,000/month, 6 months key money. Available",
+  "desc": "From Facebook — 2-bedroom apartment on Francis Road, Wellawatte: 3rd floor, A/C in one bedroom, hot water, spacious kitchen, 24/7 security, parking for one vehicle. Rs 150,000/month furnished, Rs 140,000 unfurnished, 6",
   "photos": []
  },
  {
@@ -222,7 +242,7 @@
    "Kitchen"
   ],
   "phone": "0777514675",
-  "days": 2,
+  "days": 1,
   "featured": false,
   "source": "facebook",
   "url": "https://facebook.com/groups/435342331071271/permalink/1827550945183729/",
@@ -455,7 +475,7 @@
  },
  {
   "id": "fbpost-1456037530067000",
-  "title": "Veenu Homestay — Badulla town, upper floor for 2–8",
+  "title": "Veenu Homestay — Badulla, 500 m from bus stop",
   "uni": "Uva Wellassa University",
   "city": "Badulla",
   "price": 0,
@@ -464,13 +484,13 @@
   "dist": "see ad",
   "facs": [],
   "phone": "0762100761",
-  "days": 6,
+  "days": 1,
   "featured": false,
   "source": "facebook",
   "url": "https://facebook.com/groups/444559517881478/permalink/1456037530067000/",
   "lat": 6.985,
   "lng": 81.058,
-  "desc": "From Facebook — Veenu homestay in Badulla, quiet house stay, upper floor for 2–8 people, walking distance to town. Home-from-home stay.",
+  "desc": "From Facebook — Veenu homestay in Badulla, close to town, comfortable stay, 500 m to the bus stop.",
   "photos": []
  },
  {
