@@ -1,23 +1,27 @@
 [
  {
-  "id": "fbpost-1464326612571425",
-  "title": "Boarding for 3 girls near Uva Wellassa University, Badulla",
-  "uni": "Uva Wellassa University",
-  "city": "Badulla",
-  "price": 0,
-  "type": "Boarding",
-  "gender": "Girls",
+  "id": "patpat-451306",
+  "title": "Room for Rent in Moratuwa",
+  "uni": "University of Moratuwa",
+  "city": "Moratuwa",
+  "price": 13500,
+  "type": "Single room",
+  "gender": "Any",
   "dist": "see ad",
   "facs": [],
-  "phone": "0707232870",
+  "phone": "+94773179330",
   "days": 1,
   "featured": false,
-  "source": "facebook",
-  "url": "https://facebook.com/groups/444559517881478/permalink/1464326612571425/",
-  "lat": 6.987,
-  "lng": 81.0565,
-  "desc": "From Facebook — Boarding for 3 girls near Uva Wellassa University, Badulla. Call 0707232870.",
-  "photos": []
+  "source": "patpat.lk",
+  "url": "https://patpat.lk/en/ad/property/room-for-rent-in-moratuwa-451306",
+  "lat": 6.7754,
+  "lng": 79.8802,
+  "desc": "Imported from patpat.lk — Room for Rent – Moratuwa Quiet, comfortable room available in a house in a calm and peaceful residential area of Moratuwa. Conveniently located relatively close to Galle Road, with easy access",
+  "photos": [
+   "https://cdn.patpat.lk/listing-media-files/uploads/rpPxBibs38zeO6yK0XX5SWaPXqXGqXy9D4evQZeZ.jpg",
+   "https://cdn.patpat.lk/listing-media-files/uploads/Ll6OTcd4qo5e4X7qevrrYDWW8p5sFRIWMmWJMIii.jpg",
+   "https://cdn.patpat.lk/listing-media-files/uploads/EjoRUmECelaTz2waEXNKo99JvDrUYABJOS7sPwzk.jpg"
+  ]
  },
  {
   "id": "patpat-449501",
@@ -183,10 +187,10 @@
  },
  {
   "id": "fbpost-2230039414595620",
-  "title": "2-bedroom apartment for rent — Wellawatte (Colombo 06)",
+  "title": "Apartment for rent — Wellawatte (Colombo 06)",
   "uni": "University of Colombo",
   "city": "Wellawatta (Colombo 06)",
-  "price": 150000,
+  "price": 140000,
   "type": "Boarding",
   "gender": "Any",
   "dist": "see ad",
@@ -201,7 +205,7 @@
   "url": "https://facebook.com/groups/911578053108436/permalink/2230039414595620/",
   "lat": 6.927,
   "lng": 79.861,
-  "desc": "From Facebook — 2-bedroom apartment on Francis Road, Wellawatte: 3rd floor, A/C in one bedroom, hot water, spacious kitchen, 24/7 security, parking for one vehicle. Rs 150,000/month furnished, Rs 140,000 unfurnished, 6",
+  "desc": "From Facebook — 2-bedroom apartment on Frances Road, Wellawatte, behind Cargills Food City: 3rd floor, spacious kitchen, hot water, 24/7 security, parking for one vehicle. Rs 140,000/month, 6 months key money. Available",
   "photos": []
  },
  {
@@ -218,7 +222,7 @@
    "Kitchen"
   ],
   "phone": "0777514675",
-  "days": 1,
+  "days": 2,
   "featured": false,
   "source": "facebook",
   "url": "https://facebook.com/groups/435342331071271/permalink/1827550945183729/",
@@ -451,7 +455,7 @@
  },
  {
   "id": "fbpost-1456037530067000",
-  "title": "Veenu Homestay — Badulla, 500 m from bus stop",
+  "title": "Veenu Homestay — Badulla town, upper floor for 2–8",
   "uni": "Uva Wellassa University",
   "city": "Badulla",
   "price": 0,
@@ -460,13 +464,13 @@
   "dist": "see ad",
   "facs": [],
   "phone": "0762100761",
-  "days": 1,
+  "days": 6,
   "featured": false,
   "source": "facebook",
   "url": "https://facebook.com/groups/444559517881478/permalink/1456037530067000/",
   "lat": 6.985,
   "lng": 81.058,
-  "desc": "From Facebook — Veenu homestay in Badulla, close to town, comfortable stay, 500 m to the bus stop.",
+  "desc": "From Facebook — Veenu homestay in Badulla, quiet house stay, upper floor for 2–8 people, walking distance to town. Home-from-home stay.",
   "photos": []
  },
  {
