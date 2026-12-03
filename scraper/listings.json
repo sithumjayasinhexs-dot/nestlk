@@ -1,5 +1,27 @@
 [
  {
+  "id": "fbpost-2233583880907840",
+  "title": "House for rent — Leslie Ranagala Mawatha, Borella (Colombo 08)",
+  "uni": "University of Colombo",
+  "city": "Borella (Colombo 08)",
+  "price": 48000,
+  "type": "House",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [
+   "Kitchen"
+  ],
+  "phone": "0705151635",
+  "days": 1,
+  "featured": false,
+  "source": "facebook",
+  "url": "https://facebook.com/groups/911578053108436/permalink/2233583880907840/",
+  "lat": 6.927,
+  "lng": 79.861,
+  "desc": "From Facebook — House for rent on Leslie Ranagala Mawatha, Borella (Colombo 08), 5 min from Borella town: 2 bedrooms, spacious hall, kitchen and bathroom, ceiling done. Rs 48,000/month.",
+  "photos": []
+ },
+ {
   "id": "patpat-453376",
   "title": "Room for Rent in Biyagama",
   "uni": "University of Kelaniya",
@@ -630,23 +652,22 @@
   "title": "House for rent — Hammalawa Road, Kuliyapitiya",
   "uni": "Wayamba University",
   "city": "Kuliyapitiya",
-  "price": 0,
+  "price": 25000,
   "type": "House",
   "gender": "Any",
   "dist": "see ad",
   "facs": [
    "Kitchen",
-   "Attached bathroom",
    "Parking"
   ],
   "phone": "0761154177",
-  "days": 0,
+  "days": 1,
   "featured": false,
   "source": "facebook",
   "url": "https://facebook.com/groups/911578053108436/permalink/2230821107850784/",
   "lat": 7.4696,
   "lng": 80.0388,
-  "desc": "From Facebook — Single-storey house for rent on Hammalawa Road, 1 km from Kuliyapitiya town: 2 bedrooms, kitchen, bathroom, hall and verandah, with parking and clean well water. Available from 5 January.",
+  "desc": "From Facebook — Single-storey house on Hammalawa Road, 1 km from Kuliyapitiya town: 2 bedrooms, kitchen, outside bathroom, hall, verandah, parking, clean well water. Rs 25,000/month, 2 months key money.",
   "photos": []
  },
  {
