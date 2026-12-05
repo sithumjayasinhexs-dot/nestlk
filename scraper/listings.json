@@ -1,5 +1,27 @@
 [
  {
+  "id": "ikman-L2VuL2FkL2Et",
+  "title": "\"A Spacious Room (Annex) For Rent In Malabe Area Only Male Students\"",
+  "uni": "",
+  "city": "Colombo",
+  "price": 11000,
+  "type": "Annex",
+  "gender": "Boys",
+  "dist": "see ad",
+  "facs": [],
+  "phone": null,
+  "days": 0,
+  "featured": false,
+  "source": "ikman.lk",
+  "url": "https://ikman.lk/en/ad/a-spacious-room-annex-for-rent-in-malabe-area-only-male-students-for-rent-colombo",
+  "lat": 7.8776,
+  "lng": 80.7779,
+  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
+  "photos": [
+   "photos/ikman-L2VuL2FkL2Et-1.jpg"
+  ]
+ },
+ {
   "id": "patpat-455041",
   "title": "Annex for Rent in Galle",
   "uni": "University of Ruhuna",
@@ -8934,26 +8956,6 @@
   "lat": 7.285,
   "lng": 80.6175,
   "desc": "From Facebook Marketplace — Room For Rent Rajagiriya Near tha Hewawitharana School new house Call :075- 3375185 071-2219198; open the original listing for contact and full details.",
-  "photos": []
- },
- {
-  "id": "fbmkt-1788340722311972",
-  "title": "Rooms for Rent",
-  "uni": "University of Peradeniya",
-  "city": "Kandy",
-  "price": 12500,
-  "type": "Single room",
-  "gender": "Any",
-  "dist": "see ad",
-  "facs": [],
-  "phone": null,
-  "days": 0,
-  "featured": false,
-  "source": "facebook",
-  "url": "https://www.facebook.com/marketplace/item/1788340722311972",
-  "lat": 7.2818,
-  "lng": 80.6198,
-  "desc": "From Facebook Marketplace — Room & attached washroom; open the original listing for contact and full details.",
   "photos": []
  }
 ]
