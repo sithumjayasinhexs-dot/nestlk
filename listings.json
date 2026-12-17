@@ -1,5 +1,28 @@
 [
  {
+  "id": "ikman-L2VuL2FkL2dp",
+  "title": "Girls' Boarding Rooms for Rent – Kohuwala, Dutugemunu Street",
+  "uni": "",
+  "city": "Colombo",
+  "price": 20000,
+  "type": "Boarding house",
+  "gender": "Girls",
+  "dist": "see ad",
+  "facs": [],
+  "phone": null,
+  "days": 0,
+  "featured": false,
+  "source": "ikman.lk",
+  "url": "https://ikman.lk/en/ad/girls-boarding-rooms-for-rent-kohuwala-dutugemunu-street-for-rent-colombo-2",
+  "lat": 7.8812,
+  "lng": 80.7652,
+  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
+  "photos": [
+   "photos/ikman-L2VuL2FkL2dp-1.jpg",
+   "photos/ikman-L2VuL2FkL2dp-3.jpg"
+  ]
+ },
+ {
   "id": "fbpost-2250346849231543",
   "title": "Annex for boys — Waragoda, Kelaniya",
   "uni": "University of Kelaniya",
@@ -9099,29 +9122,6 @@
    "photos/ikman-L2VuL2FkL2Jv-1.jpg",
    "photos/ikman-L2VuL2FkL2Jv-2.jpg",
    "photos/ikman-L2VuL2FkL2Jv-3.jpg"
-  ]
- },
- {
-  "id": "ikman-L2VuL2FkL21h",
-  "title": "Malabe Boarding Rooms Rent",
-  "uni": "University of Sri Jayewardenepura",
-  "city": "Malabe",
-  "price": 13500,
-  "type": "Boarding house",
-  "gender": "Any",
-  "dist": "see ad",
-  "facs": [],
-  "phone": null,
-  "days": 0,
-  "featured": false,
-  "source": "ikman.lk",
-  "url": "https://ikman.lk/en/ad/malabe-boarding-rooms-for-rent-colombo",
-  "lat": 6.9037,
-  "lng": 79.9487,
-  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
-  "photos": [
-   "photos/ikman-L2VuL2FkL21h-1.jpg",
-   "photos/ikman-L2VuL2FkL21h-3.jpg"
   ]
  }
 ]
