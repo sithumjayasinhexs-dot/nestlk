@@ -1,5 +1,28 @@
 [
  {
+  "id": "ikman-L2VuL2FkL2Jh",
+  "title": "Battaramulla Boarding - Sharing Room To Rent",
+  "uni": "",
+  "city": "Colombo",
+  "price": 13000,
+  "type": "Boarding house",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [],
+  "phone": null,
+  "days": 0,
+  "featured": false,
+  "source": "ikman.lk",
+  "url": "https://ikman.lk/en/ad/battaramulla-boarding-sharing-room-to-rent-for-rent-colombo",
+  "lat": 7.8647,
+  "lng": 80.7766,
+  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
+  "photos": [
+   "photos/ikman-L2VuL2FkL2Jh-1.jpg",
+   "photos/ikman-L2VuL2FkL2Jh-2.jpg"
+  ]
+ },
+ {
   "id": "ikman-L2VuL2FkL2dp",
   "title": "Girls' Boarding Rooms for Rent – Kohuwala, Dutugemunu Street",
   "uni": "",
@@ -9098,30 +9121,6 @@
    "photos/ikman-L2VuL2FkLzEt-1.jpg",
    "photos/ikman-L2VuL2FkLzEt-2.jpg",
    "photos/ikman-L2VuL2FkLzEt-3.jpg"
-  ]
- },
- {
-  "id": "ikman-L2VuL2FkL2Jv",
-  "title": "Boarding Room For Rent - Ladies/Student In Wijerama, Nugegoda",
-  "uni": "University of Sri Jayewardenepura",
-  "city": "Nugegoda",
-  "price": 9000,
-  "type": "Boarding house",
-  "gender": "Girls",
-  "dist": "see ad",
-  "facs": [],
-  "phone": null,
-  "days": 0,
-  "featured": false,
-  "source": "ikman.lk",
-  "url": "https://ikman.lk/en/ad/boarding-room-for-rent-ladies-student-in-wijerama-nugegoda-for-rent-colombo-1",
-  "lat": 6.8709,
-  "lng": 79.8869,
-  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
-  "photos": [
-   "photos/ikman-L2VuL2FkL2Jv-1.jpg",
-   "photos/ikman-L2VuL2FkL2Jv-2.jpg",
-   "photos/ikman-L2VuL2FkL2Jv-3.jpg"
   ]
  }
 ]
