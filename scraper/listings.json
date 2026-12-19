@@ -1,5 +1,50 @@
 [
  {
+  "id": "ikman-L2VuL2FkLzEt",
+  "title": "1 Bed Room Annex for Rent Maharagama Town",
+  "uni": "",
+  "city": "Colombo",
+  "price": 30000,
+  "type": "Annex",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [],
+  "phone": null,
+  "days": 0,
+  "featured": false,
+  "source": "ikman.lk",
+  "url": "https://ikman.lk/en/ad/1-bed-room-annex-for-rent-maharagama-town-for-rent-colombo",
+  "lat": 7.8664,
+  "lng": 80.7639,
+  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
+  "photos": [
+   "photos/ikman-L2VuL2FkLzEt-1.jpg"
+  ]
+ },
+ {
+  "id": "ikman-L2VuL2FkL2Fu",
+  "title": "Annex/Room for Rent Near University of Moratuwa ( Katubedda)-Ladies only",
+  "uni": "",
+  "city": "Colombo",
+  "price": 17000,
+  "type": "Annex",
+  "gender": "Girls",
+  "dist": "see ad",
+  "facs": [],
+  "phone": null,
+  "days": 0,
+  "featured": false,
+  "source": "ikman.lk",
+  "url": "https://ikman.lk/en/ad/annex-room-for-rent-near-university-of-moratuwa-katubedda-ladies-only-for-rent-colombo-1",
+  "lat": 7.877,
+  "lng": 80.7739,
+  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
+  "photos": [
+   "photos/ikman-L2VuL2FkL2Fu-1.jpg",
+   "photos/ikman-L2VuL2FkL2Fu-2.jpg"
+  ]
+ },
+ {
   "id": "ikman-L2VuL2FkL2Jv",
   "title": "Boarding Room Near Punchi Borella Rent for A Lady in Wattala",
   "uni": "",
@@ -9077,53 +9122,6 @@
   "photos": [
    "photos/ikman-L2VuL2FkL3Jl-1.jpg",
    "photos/ikman-L2VuL2FkL3Jl-2.jpg"
-  ]
- },
- {
-  "id": "ikman-L2VuL2FkL29u",
-  "title": "One Room Annex for Rent Peradeniya",
-  "uni": "University of Peradeniya",
-  "city": "Kandy",
-  "price": 33000,
-  "type": "Annex",
-  "gender": "Any",
-  "dist": "see ad",
-  "facs": [],
-  "phone": null,
-  "days": 0,
-  "featured": false,
-  "source": "ikman.lk",
-  "url": "https://ikman.lk/en/ad/one-room-annex-for-rent-kandy-1",
-  "lat": 7.2864,
-  "lng": 80.6391,
-  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
-  "photos": [
-   "photos/ikman-L2VuL2FkL29u-1.jpg",
-   "photos/ikman-L2VuL2FkL29u-2.jpg"
-  ]
- },
- {
-  "id": "ikman-L2VuL2FkL3Jv",
-  "title": "Rooms with Annex Rent in Nugegoda",
-  "uni": "University of Sri Jayewardenepura",
-  "city": "Nugegoda",
-  "price": 14000,
-  "type": "Annex",
-  "gender": "Any",
-  "dist": "see ad",
-  "facs": [],
-  "phone": null,
-  "days": 0,
-  "featured": false,
-  "source": "ikman.lk",
-  "url": "https://ikman.lk/en/ad/rooms-with-annex-rent-in-nugegoda-for-rent-colombo-1",
-  "lat": 6.8753,
-  "lng": 79.8891,
-  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
-  "photos": [
-   "photos/ikman-L2VuL2FkL3Jv-1.jpg",
-   "photos/ikman-L2VuL2FkL3Jv-2.jpg",
-   "photos/ikman-L2VuL2FkL3Jv-3.jpg"
   ]
  }
 ]
