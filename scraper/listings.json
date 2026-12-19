@@ -1,5 +1,51 @@
 [
  {
+  "id": "ikman-L2VuL2FkL3Jv",
+  "title": "Room & Annex Rent in Piliyandala",
+  "uni": "",
+  "city": "Colombo",
+  "price": 15000,
+  "type": "Annex",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [],
+  "phone": null,
+  "days": 0,
+  "featured": false,
+  "source": "ikman.lk",
+  "url": "https://ikman.lk/en/ad/room-and-annex-rent-in-piliyandala-for-rent-colombo",
+  "lat": 7.8825,
+  "lng": 80.7768,
+  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
+  "photos": [
+   "photos/ikman-L2VuL2FkL3Jv-1.jpg"
+  ]
+ },
+ {
+  "id": "ikman-L2VuL2FkL3Jv",
+  "title": "Rooms Or An Annex For Rent Nugegoda, Gangodawilla",
+  "uni": "",
+  "city": "Colombo",
+  "price": 150000,
+  "type": "Annex",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [],
+  "phone": null,
+  "days": 0,
+  "featured": false,
+  "source": "ikman.lk",
+  "url": "https://ikman.lk/en/ad/rooms-or-an-annex-for-rent-nugegoda-gangodawilla-for-rent-colombo-1",
+  "lat": 7.8756,
+  "lng": 80.7764,
+  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
+  "photos": [
+   "photos/ikman-L2VuL2FkL3Jv-1.jpg",
+   "photos/ikman-L2VuL2FkL3Jv-2.jpg",
+   "photos/ikman-L2VuL2FkL3Jv-3.jpg"
+  ]
+ },
+ {
   "id": "ikman-L2VuL2FkLzEt",
   "title": "1 Bed Room Annex for Rent Maharagama Town",
   "uni": "",
@@ -9075,53 +9121,6 @@
    "https://cdn.patpat.lk/listing-media-files/uploads/tfkBTUDO4acsEj255GIGDdd4ku5YZvuD9RERjYoj.jpg",
    "https://cdn.patpat.lk/listing-media-files/uploads/dB1yb6yoomanuUNW2XQG2ukEXoboaxt1gpvz5CAK.jpg",
    "https://cdn.patpat.lk/listing-media-files/uploads/STB5rnLZlJviauznNxLvFuh63AaywzI19Boy3rvv.jpg"
-  ]
- },
- {
-  "id": "patpat-411369",
-  "title": "Room for Rent in Athurugiriya",
-  "uni": "University of Sri Jayewardenepura",
-  "city": "Athurugiriya",
-  "price": 13000,
-  "type": "Single room",
-  "gender": "Gents",
-  "dist": "see ad",
-  "facs": [],
-  "phone": "+94775154873",
-  "days": 6,
-  "featured": false,
-  "source": "patpat.lk",
-  "url": "https://patpat.lk/en/ad/property/room-for-rent-in-athurugiriya-411369",
-  "lat": 6.8796,
-  "lng": 79.9863,
-  "desc": "Imported from patpat.lk — Rent room office boy aturugiriya millanium city opposite lanwa 697 bus root",
-  "photos": [
-   "https://cdn.patpat.lk/listing-media-files/uploads/0bLMdogYYG9G3P97qbsDq023Ih8M0dcPuNV4gX29.jpg",
-   "https://cdn.patpat.lk/listing-media-files/uploads/bHWMzvnPN5smza1K5vx5laUVYQeofyNeClSmipjK.jpg",
-   "https://cdn.patpat.lk/listing-media-files/uploads/TnwOZwhMYYUAlLmXWuQWVXNc68vuerzVNVgQd0Ej.jpg"
-  ]
- },
- {
-  "id": "ikman-L2VuL2FkL3Jl",
-  "title": "Rent / Bording ROOMs Accommodation/ Hostel For Working Girls In Malabe",
-  "uni": "University of Sri Jayewardenepura",
-  "city": "Malabe",
-  "price": 12500,
-  "type": "Single room",
-  "gender": "Girls",
-  "dist": "see ad",
-  "facs": [],
-  "phone": null,
-  "days": 0,
-  "featured": false,
-  "source": "ikman.lk",
-  "url": "https://ikman.lk/en/ad/rent-bording-rooms-accommodation-hostel-for-working-girls-in-malabe-for-rent-colombo",
-  "lat": 6.9037,
-  "lng": 79.9542,
-  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
-  "photos": [
-   "photos/ikman-L2VuL2FkL3Jl-1.jpg",
-   "photos/ikman-L2VuL2FkL3Jl-2.jpg"
   ]
  }
 ]
