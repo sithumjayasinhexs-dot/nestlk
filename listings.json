@@ -1,5 +1,29 @@
 [
  {
+  "id": "ikman-L2VuL2FkL3Jl",
+  "title": "Rent two staff annex rooms with beds",
+  "uni": "",
+  "city": "Colombo",
+  "price": 110000,
+  "type": "Annex",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [],
+  "phone": null,
+  "days": 0,
+  "featured": false,
+  "source": "ikman.lk",
+  "url": "https://ikman.lk/en/ad/rent-two-staff-annex-rooms-with-beds-for-rent-colombo",
+  "lat": 7.8755,
+  "lng": 80.7817,
+  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
+  "photos": [
+   "photos/ikman-L2VuL2FkL3Jl-1.jpg",
+   "photos/ikman-L2VuL2FkL3Jl-2.jpg",
+   "photos/ikman-L2VuL2FkL3Jl-3.jpg"
+  ]
+ },
+ {
   "id": "ikman-L2VuL2FkL3Jv",
   "title": "Room & Annex Rent in Piliyandala",
   "uni": "",
@@ -9097,30 +9121,6 @@
    "https://cdn.patpat.lk/listing-media-files/uploads/ryt8zeQDx4Bz0wuF8qolHa1RpqFCLa12Zqqpqj8H.jpg",
    "https://cdn.patpat.lk/listing-media-files/uploads/04HHLbkOdwa59UOoe59hWvVtI42uLHIjJ9AMAs2u.jpg",
    "https://cdn.patpat.lk/listing-media-files/uploads/Ez7zZ07OoeypYImAmE1xbQ1QnFQOLEVcOIOjYxX4.jpg"
-  ]
- },
- {
-  "id": "patpat-411680",
-  "title": "Annex for Rent in Yakkala",
-  "uni": "University of Kelaniya",
-  "city": "Yakkala",
-  "price": 30000,
-  "type": "Annex",
-  "gender": "Any",
-  "dist": "see ad",
-  "facs": [],
-  "phone": "+94714476874",
-  "days": 5,
-  "featured": false,
-  "source": "patpat.lk",
-  "url": "https://patpat.lk/en/ad/property/annex-for-rent-in-yakkala-411680",
-  "lat": 7.065,
-  "lng": 80.033,
-  "desc": "Imported from patpat.lk — Upstairs Annex for Rent – Gampaha Road, Yakkala A fully separate upstairs annex is now available for rent in a convenient and peaceful area on Gampaha Road, Yakkala. ( Available from December",
-  "photos": [
-   "https://cdn.patpat.lk/listing-media-files/uploads/tfkBTUDO4acsEj255GIGDdd4ku5YZvuD9RERjYoj.jpg",
-   "https://cdn.patpat.lk/listing-media-files/uploads/dB1yb6yoomanuUNW2XQG2ukEXoboaxt1gpvz5CAK.jpg",
-   "https://cdn.patpat.lk/listing-media-files/uploads/STB5rnLZlJviauznNxLvFuh63AaywzI19Boy3rvv.jpg"
   ]
  }
 ]
