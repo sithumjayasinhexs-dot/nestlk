@@ -1,5 +1,29 @@
 [
  {
+  "id": "ikman-L2VuL2FkL3Nk",
+  "title": "(SDR 890) Rent two staff annex rooms with beds",
+  "uni": "",
+  "city": "Colombo",
+  "price": 110000,
+  "type": "Annex",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [],
+  "phone": null,
+  "days": 0,
+  "featured": false,
+  "source": "ikman.lk",
+  "url": "https://ikman.lk/en/ad/sdr-890-rent-two-staff-annex-rooms-with-beds-for-rent-colombo",
+  "lat": 7.8765,
+  "lng": 80.7673,
+  "desc": "Imported from ikman.lk — photos shown; open the original ad for contact and full details.",
+  "photos": [
+   "photos/ikman-L2VuL2FkL3Nk-1.jpg",
+   "photos/ikman-L2VuL2FkL3Nk-2.jpg",
+   "photos/ikman-L2VuL2FkL3Nk-3.jpg"
+  ]
+ },
+ {
   "id": "ikman-L2VuL2FkL3Jl",
   "title": "Rent two staff annex rooms with beds",
   "uni": "",
@@ -9097,30 +9121,6 @@
    "https://cdn.patpat.lk/listing-media-files/uploads/mxCCxqO8jUhErM0GPuIpo5wxvufwyH3wQB8bmcEo.jpg",
    "https://cdn.patpat.lk/listing-media-files/uploads/TSLpUM0GVfCDwFcWoRxDK104jeb6cO5JjVJMRJUc.jpg",
    "https://cdn.patpat.lk/listing-media-files/uploads/TeSDA3ITtDI87lzanRO5C4R3MtoSBQZYjJKtEgyB.jpg"
-  ]
- },
- {
-  "id": "patpat-412635",
-  "title": "Room for Rent in Nugegoda",
-  "uni": "University of Sri Jayewardenepura",
-  "city": "Nugegoda",
-  "price": 30000,
-  "type": "Single room",
-  "gender": "Ladies",
-  "dist": "see ad",
-  "facs": [],
-  "phone": "+94752075605",
-  "days": 4,
-  "featured": false,
-  "source": "patpat.lk",
-  "url": "https://patpat.lk/en/ad/property/room-for-rent-in-nugegoda-412635",
-  "lat": 6.874,
-  "lng": 79.8885,
-  "desc": "Imported from patpat.lk — Room for rent girls in nugegoda We want working girls for singale room. Room was full tiled and bathroom. Bed,Table,chair will be given and kitchen facility. Near the delkada and embuldeniya",
-  "photos": [
-   "https://cdn.patpat.lk/listing-media-files/uploads/ryt8zeQDx4Bz0wuF8qolHa1RpqFCLa12Zqqpqj8H.jpg",
-   "https://cdn.patpat.lk/listing-media-files/uploads/04HHLbkOdwa59UOoe59hWvVtI42uLHIjJ9AMAs2u.jpg",
-   "https://cdn.patpat.lk/listing-media-files/uploads/Ez7zZ07OoeypYImAmE1xbQ1QnFQOLEVcOIOjYxX4.jpg"
   ]
  }
 ]
