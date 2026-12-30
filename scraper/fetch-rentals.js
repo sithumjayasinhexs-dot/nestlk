@@ -212,7 +212,7 @@ async function fetchPhotos(browser, adUrl, id) {
   }
   await browser.close();
 
-  const merged = [...fresh, ...existing].slice(0, 400); // cap file size
+  const merged = [...fresh, ...existing];
   fs.writeFileSync(fp, JSON.stringify(merged, null, 1));
 
   // prune photos whose listings aged out (bounds repo storage)
