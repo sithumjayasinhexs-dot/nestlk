@@ -1,5 +1,53 @@
 [
  {
+  "id": "patpat-474165",
+  "title": "Room for Rent in Battaramulla",
+  "uni": "University of Sri Jayewardenepura",
+  "city": "Battaramulla",
+  "price": 25000,
+  "type": "Single room",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [],
+  "phone": "+94764049791",
+  "days": 1,
+  "featured": false,
+  "source": "patpat.lk",
+  "url": "https://patpat.lk/en/ad/property/room-for-rent-in-battaramulla-474165",
+  "lat": 6.906,
+  "lng": 79.9175,
+  "desc": "Imported from patpat.lk — Room Rent In Battaramulla koswaththa Pipe Road, Saparate entrance , Fully tied and with furniture Parking available Peaceful and good residential area Monthly rent 25,000.00 Advance 60,000.00",
+  "photos": [
+   "https://cdn.patpat.lk/listing-media-files/uploads/LsbzBI2ZPpBuikIGn7FoOhrl0YuCZGyMCupYU3Md.jpg?v=1798571971",
+   "https://cdn.patpat.lk/listing-media-files/uploads/1ZSq8A93iNma2VHhhFCchKqJ3TF2wDxcrOXS0aCy.jpg?v=1798571971",
+   "https://cdn.patpat.lk/listing-media-files/uploads/DiLVgT8Xoy1XnZViz1d46v5hGaPXPxTEhY80Lcg9.jpg?v=1798571971"
+  ]
+ },
+ {
+  "id": "patpat-474166",
+  "title": "Annex for Rent in Battaramulla",
+  "uni": "University of Sri Jayewardenepura",
+  "city": "Battaramulla",
+  "price": 45000,
+  "type": "Annex",
+  "gender": "Any",
+  "dist": "see ad",
+  "facs": [],
+  "phone": "+94764049791",
+  "days": 1,
+  "featured": false,
+  "source": "patpat.lk",
+  "url": "https://patpat.lk/en/ad/property/annex-for-rent-in-battaramulla-474166",
+  "lat": 6.9064,
+  "lng": 79.9172,
+  "desc": "Imported from patpat.lk — Annex Rent In Battaramulla koswatta pipe road Separate entrance Fully tiled anex with attached bathroom Parking available With furniture Highy respect residential area",
+  "photos": [
+   "https://cdn.patpat.lk/listing-media-files/uploads/iSFdjSYD7eQqo1H2tA8Ffor8j5urAJjzo367tJkd.jpg?v=1798572529",
+   "https://cdn.patpat.lk/listing-media-files/uploads/4Am1cHB8kWVRDo3mx92xbKTTLoPIZuqXsar3rCyH.jpg?v=1798572531",
+   "https://cdn.patpat.lk/listing-media-files/uploads/mbRulaZLPqd8UGvGJCtwjW882kyByNAZI6m2Qfdq.jpg?v=1798572533"
+  ]
+ },
+ {
   "id": "fbpost-2266015807664647",
   "title": "Boys' boarding rooms within walking distance of Kuliyapitiya",
   "uni": "Wayamba University",
